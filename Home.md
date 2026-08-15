@@ -1,1 +1,1 @@
-Welcome to the okaeshi wiki!
+* ドキュメントサイト: https://okaeshi.daxchx-v1.workers.dev/
